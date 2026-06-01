@@ -1,0 +1,53 @@
+{
+  "name": "pose-rep-engine",
+  "version": "0.1.0",
+  "description": "Framework-agnostic engine for counting bodyweight-exercise reps from pose landmarks, with built-in form validation and cheat resistance.",
+  "type": "module",
+  "main": "dist/index.js",
+  "module": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "sideEffects": false,
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "pose",
+    "pose-detection",
+    "pose-estimation",
+    "blazepose",
+    "mediapipe",
+    "pushup",
+    "rep-counter",
+    "rep-counting",
+    "fitness",
+    "exercise",
+    "react-native",
+    "vision-camera"
+  ],
+  "author": "",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/<your-username>/pose-rep-engine.git"
+  },
+  "devDependencies": {
+    "typescript": "^5.6.0",
+    "vitest": "^2.1.0"
+  }
+}
